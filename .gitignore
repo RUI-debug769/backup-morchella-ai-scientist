@@ -1,0 +1,38 @@
+# 通用
+.env
+*.key
+*.pem
+secrets/
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# 数据与模型（大文件；按需用 Git LFS 或云存储）
+data/raw/**
+!data/raw/.gitkeep
+data/processed/**
+!data/processed/.gitkeep
+models/**
+!models/.gitkeep
+*.h5
+*.pt
+*.pkl
+*.parquet
+*.mzML
+*.raw
+
+# 分析中间产物
+analysis/*.tmp
+*.log
+
+# 系统
+.DS_Store
+Thumbs.db
+
+# 图表大文件（保留矢量源，忽略临时导出）
+figures/*.tmp.png
