@@ -261,7 +261,7 @@ Morchella_AI_Scientist/
 
 ### 8.1 Zotero 文献库
 
-- **本地路径**：需确认 Zotero 数据目录位置
+- **本地路径**：`D:\Zotero`
 - **同步方式**：Better BibTeX 自动导出 JSON → `scripts/literature_pipeline.py` 解析
 - **文献入仓流程**：
   ```
@@ -271,7 +271,7 @@ Morchella_AI_Scientist/
 
 ### 8.2 Obsidian 知识图谱
 
-- **Vault 路径**：需确认 Obsidian vault 位置（建议：`C:\Users\26404\Documents\ResearchVault`）
+- **Vault 路径**：`D:\Obsidian\Vault\Research`
 - **同步方式**：`scripts/obsidian_sync.py` 将 `knowledge/` 同步至 vault
 - **双链规范**：跨文件引用用 `[[文件名]]`，概念用 `#tag`
 

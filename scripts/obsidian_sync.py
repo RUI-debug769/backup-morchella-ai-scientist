@@ -5,7 +5,7 @@ obsidian_sync.py — Obsidian 知识库同步
 用途：将 knowledge/ 目录的内容同步到 Obsidian vault，支持双向同步。
 
 用法：
-  python scripts/obsidian_sync.py --vault "C:/Users/26404/Documents/ResearchVault"
+  python scripts/obsidian_sync.py --vault "D:/Obsidian/Vault/Research"
   python scripts/obsidian_sync.py --dry-run    # 预览变更，不实际写入
   python scripts/obsidian_sync.py --pull       # 从 vault 拉取变更
   python scripts/obsidian_sync.py --watch      # 监控模式（需 watchdog）
@@ -167,7 +167,7 @@ def sync_to_vault(vault_path, dry_run=False):
 
 def main():
     parser = argparse.ArgumentParser(description="Obsidian 知识库同步")
-    parser.add_argument("--vault", default="C:/Users/26404/Documents/ResearchVault",
+    parser.add_argument("--vault", default="D:/Obsidian/Vault/Research",
                         help="Obsidian vault 路径")
     parser.add_argument("--dry-run", action="store_true", help="预览模式")
     parser.add_argument("--pull", action="store_true", help="从 vault 拉取变更（待实现）")

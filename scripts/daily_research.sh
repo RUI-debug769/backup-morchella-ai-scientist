@@ -61,7 +61,7 @@ banner "Step 1/6: 状态恢复"
 log "📋 读取 Research Passport..."
 if [ -f "$PASSPORT" ]; then
     # 提取关键状态（使用 Python）
-    python3 -c "
+    python -c "
 import json
 with open('$PASSPORT', 'r') as f:
     p = json.load(f)
@@ -120,7 +120,7 @@ log "🔄 同步到 Obsidian vault..."
 if [ "$DRY_RUN" = true ]; then
     log "  (dry-run) vault 同步跳过"
 else
-    python3 "$ROOT/scripts/obsidian_sync.py" --vault "$HOME/Documents/ResearchVault" 2>&1 | tee -a "$LOG_FILE" || log "⚠ Obsidian 同步异常（vault 可能未配置）"
+    python "$ROOT/scripts/obsidian_sync.py" --vault "D:/Obsidian/Vault/Research" 2>&1 | tee -a "$LOG_FILE" || log "⚠ Obsidian 同步异常（vault 可能未配置）"
 fi
 
 # =====================================================================
