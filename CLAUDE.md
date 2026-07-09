@@ -21,11 +21,12 @@
 - **课题**：多模态 AI 驱动的羊肚菌干燥动态风味演化预测
 - **科学目标**：构建可解释 AI 框架，整合
   1. 干燥动力学
-  2. GC-IMS 挥发性指纹
+  2. 挥发组学 volatilomics（**HS-SPME-GC-MS** 为主平台；实验室无 GC-IMS，可外送作指纹补充）
   3. LC-MS 代谢组
   4. 机器学习
   5. 深度学习
 - **主科学问题**：干燥如何调控代谢转化与挥发性风味演化？AI 如何预测风味品质动态？
+- **平台决策**：挥发物模态平台见 `knowledge/Ideas/decision_volatile_platform.md`（GC-IMS 缺失 → HS-SPME-GC-MS 升级替代 + 分层 MVE 路线）。
 
 ---
 

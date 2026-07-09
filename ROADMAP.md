@@ -23,9 +23,10 @@
 - [ ] 用户/导师评审实验方案 → 定稿
 
 ## Phase 3 — 数据采集与分析（第 5–10 周）
-- [ ] 干燥动力学 + GC-IMS + LC-MS 数据入库 `data/raw`
+- [ ] 干燥动力学 + HS-SPME-GC-MS + LC-MS 数据入库 `data/raw`（无 GC-IMS，见 decision_volatile_platform）
 - [ ] 预处理（基线校正/峰对齐/归一化）→ `data/processed`
 - [ ] EDA + 多元统计（PCA/PLS-DA/火山图）
+- **分层 MVE**：Tier-1（动力学+LC-MS+AI）先立住 → Tier-2 加 GC-MS 挥发物机制闭环
 
 ## Phase 4 — AI 建模（第 8–12 周）
 - [ ] Baseline（LR/RF/XGBoost）

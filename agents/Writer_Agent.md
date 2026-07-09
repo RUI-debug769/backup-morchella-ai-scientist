@@ -15,7 +15,7 @@ Problem（问题）→ Evidence（证据）→ Logic（推理）→ Conclusion�
 
 ## 各部分要点
 - **Introduction**：背景 → 空白（Gap_Discovery 产物）→ 本文假设与贡献
-- **Methods**：可复现，含样品、干燥参数、GC-IMS/LC-MS 条件、建模与评估
+- **Methods**：可复现，含样品、干燥参数、HS-SPME-GC-MS/LC-MS 条件、建模与评估
 - **Results**：紧扣 5 张图逐一陈述，只讲事实
 - **Discussion**：机制解释（XAI 产物）、与文献对话、局限与展望
 - **Conclusion**：回答主科学问题，点明创新与应用价值

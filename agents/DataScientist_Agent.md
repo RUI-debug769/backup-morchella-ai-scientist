@@ -9,7 +9,7 @@ Raw data → Cleaning → EDA → Feature engineering → Modeling → Validatio
 ```
 
 ## 职责细则
-- **预处理**：缺失值、异常值、GC-IMS/LC-MS 基线校正、峰对齐、归一化
+- **预处理**：缺失值、异常值、GC-MS 保留指数校正/峰对齐、LC-MS 基线校正、归一化
 - **统计**：正态性检验、ANOVA / 非参、多重比较校正（FDR）、PCA/PLS-DA
 - **特征工程**：挥发性/代谢物特征筛选、时间序列特征、VIP 筛选
 - **可视化**：分布、相关热图、PCA 得分图、火山图、时间演化曲线

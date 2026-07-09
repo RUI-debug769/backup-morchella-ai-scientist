@@ -5,7 +5,8 @@
 ## P0 — 立即
 - [x] 轻量科学栈已装：scipy 1.17.1 / scikit-learn 1.9.0 / xgboost 3.2.0 / shap 0.51.0
 - [ ] torch / transformers 暂缓 —— **待数据规模确认后再决定是否上深度学习**
-- [ ] 确认原始数据来源与格式（干燥动力学 / GC-IMS / LC-MS）—— **待用户提供**
+- [ ] 确认原始数据来源与格式（干燥动力学 / HS-SPME-GC-MS / LC-MS）—— **待用户提供**
+- [x] 挥发物平台决策：无 GC-IMS → HS-SPME-GC-MS 替代（decision_volatile_platform）
 - [x] 启动 Literature Agent，PubMed 首轮检索完成（16+ 篇题录）
 
 ## P1 — 本周

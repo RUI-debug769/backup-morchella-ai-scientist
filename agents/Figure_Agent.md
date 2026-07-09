@@ -5,7 +5,7 @@
 
 ## 论文图规划（默认 5 图）
 - **Figure 1 — Research framework**：科学问题 + 多模态整合总览
-- **Figure 2 — Experimental workflow**：样品 → 干燥 → 采样 → GC-IMS/LC-MS → 建模
+- **Figure 2 — Experimental workflow**：样品 → 干燥 → 采样 → HS-SPME-GC-MS/LC-MS → 建模
 - **Figure 3 — Chemical evolution**：挥发物/代谢物随干燥的动态演化（热图/曲线/火山图）
 - **Figure 4 — AI model performance**：基线 vs 高级模型对比（R²/RMSE、预测-实测散点、学习曲线）
 - **Figure 5 — Mechanistic interpretation**：SHAP + 相关网络 + 通路机制图

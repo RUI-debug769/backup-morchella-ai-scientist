@@ -35,7 +35,7 @@
 
 ## 判据
 - 空白必须「真实、重要、可验证、可发表」四者兼备
-- 优先与本项目多模态数据（干燥动力学 + GC-IMS + LC-MS）能力匹配的空白
+- 优先与本项目多模态数据（干燥动力学 + HS-SPME-GC-MS + LC-MS）能力匹配的空白
 
 ## 可调用 skill
 `novelty-assessment`、`idea-generation`、`research-compass`、`keyanlun`
