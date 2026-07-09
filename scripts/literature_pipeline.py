@@ -374,12 +374,38 @@ def main():
     parser.add_argument("--output-dir", help="Markdown 输出目录")
     parser.add_argument("--no-save", action="store_true", help="不保存 Markdown 文件")
     parser.add_argument("--report-only", action="store_true", help="仅生成检索报告")
+    parser.add_argument("--query-file", help="JSON文件（来自search-query-generator skill的输出）")
     parser.add_argument("--zotero-sync", action="store_true", help="同步到 Zotero（需配置）")
 
     args = parser.parse_args()
 
-    # 获取关键词
-    if args.from_file:
+    # --- 模式1: 使用预构建的优化查询（--query-file）---
+    if args.query_file:
+        import json
+        with open(args.query_file, "r", encoding="utf-8") as f:
+            query_data = json.load(f)
+
+        # 提取PubMed查询
+        pubmed_card = None
+        for card in query_data.get("query_cards", []):
+            if card["database"] == "pubmed":
+                pubmed_card = card
+                break
+
+        if not pubmed_card:
+            print("ERROR: No PubMed query card found in query file")
+            return
+
+        query_string = pubmed_card["query_string"]
+        print(f"[Query File] 使用优化查询: {args.query_file}")
+        print(f"  来源: search-query-generator")
+        print(f"  评分: {pubmed_card.get('evaluation_score', 'N/A')}")
+        print(f"  查询长度: {len(query_string)} chars")
+
+        # 使用优化查询进行检索
+        keywords = query_string  # 直接传入完整查询字符串
+    # --- 模式2: 简单关键词拼接（原有逻辑）---
+    elif args.from_file:
         with open(args.from_file, "r", encoding="utf-8") as f:
             keywords = [line.strip() for line in f if line.strip()]
     elif args.keywords:
