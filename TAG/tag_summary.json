@@ -1,0 +1,51 @@
+{
+  "total_papers": 3340,
+  "species_distribution": {
+    "species-other-food": 2207,
+    "species-fruit": 905,
+    "species-other": 537,
+    "species-vegetable": 283,
+    "species-other-fungi": 226,
+    "species-morchella": 80,
+    "species-agaricus": 34,
+    "species-boletus": 25,
+    "species-pleurotus": 23,
+    "species-lentinula": 17,
+    "species-truffle": 16,
+    "species-ganoderma": 11,
+    "species-cordyceps": 5,
+    "species-hericium": 5,
+    "species-flammulina": 3,
+    "species-auricularia": 2
+  },
+  "method_distribution": {
+    "method-PLSR": 1300,
+    "method-ML-general": 1294,
+    "method-DL-general": 1021,
+    "method-transformer": 888,
+    "method-ANN": 770,
+    "method-SVM": 486,
+    "method-RF": 354,
+    "method-CNN": 269,
+    "method-review": 232,
+    "method-linear": 142,
+    "method-kNN": 134,
+    "method-traditional": 131,
+    "method-XGBoost": 126,
+    "method-LSTM": 93,
+    "method-decision-tree": 76,
+    "method-RNN": 47,
+    "method-CNN-LSTM": 26
+  },
+  "target_distribution": {
+    "target-flavor": 2751,
+    "target-nutrition": 805,
+    "target-color": 488,
+    "target-shelf-life": 414,
+    "target-microstructure": 277,
+    "target-texture": 227,
+    "target-moisture": 169,
+    "target-shrinkage": 33,
+    "target-rehydration": 19
+  }
+}

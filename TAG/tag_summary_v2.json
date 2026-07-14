@@ -1,0 +1,50 @@
+{
+  "species": {
+    "species-other-food": 1778,
+    "species-other": 864,
+    "species-fruit": 647,
+    "species-vegetable": 263,
+    "species-other-fungi": 183,
+    "species-morchella": 71,
+    "species-agaricus": 26,
+    "species-boletus": 24,
+    "species-pleurotus": 22,
+    "species-lentinula": 17,
+    "species-ganoderma": 11,
+    "species-cordyceps": 5,
+    "species-hericium": 5,
+    "species-flammulina": 3,
+    "species-truffle": 3,
+    "species-auricularia": 2
+  },
+  "method": {
+    "method-ML-general": 1382,
+    "method-PLSR": 1362,
+    "method-SVM": 482,
+    "method-DL-general": 364,
+    "method-RF": 339,
+    "method-CNN": 293,
+    "method-review": 211,
+    "method-linear": 150,
+    "method-ANN": 139,
+    "method-kNN": 132,
+    "method-XGBoost": 126,
+    "method-traditional": 101,
+    "method-LSTM": 88,
+    "method-decision-tree": 51,
+    "method-transformer": 37,
+    "method-CNN-LSTM": 27,
+    "method-RNN": 27
+  },
+  "target": {
+    "target-flavor": 2700,
+    "target-nutrition": 674,
+    "target-shelf-life": 414,
+    "target-color": 393,
+    "target-texture": 227,
+    "target-moisture": 161,
+    "target-microstructure": 50,
+    "target-shrinkage": 33,
+    "target-rehydration": 22
+  }
+}
