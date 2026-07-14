@@ -1,0 +1,319 @@
+=== PAGE 1 ===
+附件2-1：
+新疆理工学院大学生创新创业训练计划
+项目申报表
+（创新训练项目）
+推荐学院： 食品科学与工程学院
+项目名称：羊肚菌智能干燥与风味品质预
+测系统研究
+项目负责人： 薛瑞
+负责人班级： 食检25-2
+负责人联系电话： 19817532995
+指导教师： 裴龙英
+申报日期： 2026年4月30日
+团队人数： 5人
+新疆理工学院教务处制
+填表日期：2026年4月30日
+=== PAGE 2 ===
+项目名称 羊肚菌智能干燥与风味品质预测系统研究
+项目所属
+学科门类食品科学
+项目类型 创新训练项目
+项目周期 2026年5月至2027年5月
+项
+目
+简
+介
+(100
+字以
+内）针对南疆羊肚菌采后易腐、干燥品质不稳定等痛点，本项目融合热泵-微波联
+合干燥技术与深度学习算法，通过多组学风味分析与LSTM时序建模，实现干燥
+终点精准判定与风味品质预测，为南疆特色食用菌高值化利用提供技术支撑。
+申
+请
+团
+队姓名年级 学号所在院系
+/专业联系电话
+负
+责
+人薛瑞2025级202504410056食品科学与工程学院
+/食品营养与检验教育19817532995
+成
+员彭振2025级202504410083食品科学与工程学院
+/食品营养与检验教育18298567325
+李庆琳2025级202504410070食品科学与工程学院
+/食品营养与检验教育19719086223
+原树雯2025级202504410048食品科学与工程学院
+/食品营养与检验教育19719082259
+李香2025级202504410076食品科学与工程学院
+/食品营养与检验教育19719087337
+指
+导
+教
+师姓名 裴龙英 单位 新疆理工学院
+姓名 单位
+=== PAGE 3 ===
+一、申请理由（包括自身具备的知识条件、自己的特长、兴趣、已有的实践创新成果等）
+对《食品化学》《食品微生物学》等核心课程有一定的了解，掌握干燥动力学、风
+味化学、多糖提取等实验技能。
+参与过生科赛、挑战杯，对指导老师的课题有一定的了解。
+具备基础仪器操作能力：热泵干燥机、微波干燥设备、质构仪、电子鼻。
+掌握Python、MATLAB编程，熟悉传感器数据采集与处理
+了解边缘计算与物联网开发（树莓派、Arduino）
+GPA前1%，对不同领域的迁移学习速度快，并对食品科学与ML的学科交叉有浓厚
+的兴趣
+2025年生科赛校级赛：乳酸菌发酵羊肚菌对其多糖结构及体外糖脂代谢酶活性的影
+响获得一等奖
+本项目依托单位新疆黑木耳工程技术研究中心是自治区级工程技术研究中心，拥有
+高效液相色谱仪、气相色谱仪、热泵干燥机、微波干燥设备、质构仪、电子鼻等设备，
+可满足本项目大部分实验需要。
+本项目结合学校食用菌研究优势与食品加工技术积累，用智能化手段解决"靠经验、
+凭感觉"的传统干燥痛点，具有明确的技术需求和应用场景。
+二、项目方案
+1、项目研究背景
+1.1国内外的研究现状及研究意义
+羊肚菌因其独特风味与营养价值备受关注，但其风味易受干燥工艺、环境因素及品
+种差异影响。近年来，国内外研究聚焦于风味形成机制解析、干燥过程智能控制及AI
+驱动的风味预测与调控，旨在提升产品品质与产业效益。
+中国学者通过整合挥发性/非挥发性成分与环境因子，揭示了羊肚菌的地理风味特
+征[1]。例如，甘肃羊肚菌因高谷氨酸含量呈现鲜味优势，河南样本富含麦芽香和甜味物
+质，重庆样本则以绿色调醛类为标志。代谢网络分析表明，醛类与游离氨基酸显著相关，
+海拔是促进醛/酮合成的关键环境因子[1-2]。六妹羊肚菌（Morchellasextelata）与进口
+羊肚菌（Morchellaimportuna）的风味对比显示，后者因更高的脂质、碳水化合物及
+1-辛烯-3-醇含量，呈现更突出的“蘑菇味”和甜味[2]。通过GC×GC-TOF-MS和UPLC-MS/MS
+技术，研究者共鉴定出631种非挥发性代谢物和242种挥发性化合物，为品种选育提供
+依据[2-3]。比利时团队结合化学分析与机器学习，从250种啤酒中识别关键风味驱动因子，
+并利用梯度提升模型（GradientBoosting）成功优化商业产品风味[4]。类似地，苦味
+预测工具BitterPredict基于AdaBoost算法，通过化学结构预测苦味，准确率超80%，
+为药物与食品开发提供支持[5]。真空干燥（VD）在保留羊肚菌营养和抗氧化活性方面表
+现最佳，而热风干燥（HAD）在DPPH清除率上更优[6]。真空冷冻干燥（VFD）能最大程
+度保持色泽与质地，但热风-微波真空联合干燥（HAD-MVD）在更短时间内达到相近品质，
+且鲜味物质和总香气含量显著高于VFD[7]。羊肚菌在55°C干燥时，醛类、烃类及吡嗪
+类物质增加，同时鲜味相关氨基酸和5′-核苷酸含量提升，推荐作为最优温度[8]。国内
+研究开发了基于LSTM的玉米干燥水分预测模型，结合多光谱成像（MSI）与BPNN模型，
+实现蘑菇水分状态无损监测[9-10]。
+国际学者提出太赫兹时域光谱成像结合卷积LSTM网络，实时预测流化床干燥中颗
+=== PAGE 4 ===
+粒食品的水分变化[11]。动态ANN模型精准预测微波-热风干燥的蘑菇含水量，确定2.5W/g
+功率密度与70°C热风为能耗与色差的最优组合[12]。
+图1LSTM网络动态调控干燥过程[12]
+DeepLabV3+与LSTM融合的智能系统，通过语义分割实时优化杏鲍菇干燥参数，提
+升外观品质[13]。便携式高光谱成像系统结合1D-CNN模型，无需预处理即可高精度预测
+蘑菇水分含量，优于传统SVMR和PLSR算法[14]。电子鼻通过传感器阵列捕获挥发性有机
+物（VOCs），结合XGBoost和SHAP解释模型，实现食品风味的分类与回归预测[15-16]。
+AI通过整合代谢组学（GC-MS、LC-MS/MS）、感官评价和分子对接数据，解析风味受体
+的激活机制，并生成新型风味分子[16-17]。例如，GradientBoosting成功筛选出啤酒中
+的关键风味化合物，并通过加标实验验证调控效果。5G与IoT技术支持下的AI干燥系
+统，通过实时数据融合实现动态调控，推动农业4.0发展[18]。
+=== PAGE 5 ===
+图2挥发性化合物检测、非挥发性成分分析，以及机器学习模型
+对风味代谢网络的预测与调控机制[15]
+从代谢网络、环境驱动到干燥动力学[19]，研究构建了风味形成的“地理-加工-代谢”
+理论框架，深化了对食用菌风味化学的理解。多组学技术（GC×GC-TOF-MS、UHPLC-MS/MS）
+与AI的结合，建立了非挥发性/挥发性代谢物的关联图谱，为风味定向设计提供新范式
+[20]。干燥温度与方法的科学筛选可平衡营养保留与风味增强；智能监测技术实现干燥过
+程无损控制，降低能耗。AI模型在水分预测、风味调控中的应用，推动蘑菇产业从经验
+驱动转向数据驱动。电子鼻、高光谱等便携设备为中小型企业提供低成本质控方案[20]。
+羊肚菌的地理风味指纹可用于原产地保护与高附加值产品开发，而品种特异性风味图谱
+指导市场精准定位。智能干燥系统通过优化能耗和减少次品率[21]，降低生产成本，符合
+绿色制造趋势。
+综上所述，国内外研究通过整合风味化学、干燥工程与人工智能，在食用菌风味形
+成机制解析、干燥工艺优化及智能调控方面取得显著进展。这些成果不仅深化了食品风
+味科学的理论基础，更推动了产业向智能化、高值化转型。
+参考文献：
+[1]ZhouX,LiX,ZhangY,etal.Geographicalflavorfingerprintingofmorels:integrated
+analysisofvolatileandnon-volatilecomponentswithenvironmentaldriversacross
+Chineseregions[J].FoodChemistry,2025:146137.
+[2]ZhangY,LiX,ZhaoZ,etal.Comprehensiveinvestigationonnon-volatileandvolatile
+flavorcompoundsintheMorchellasextelataandMorchellaimportunaby
+UPLC-MS/MSandGC×GC-TOF-MS[J].FoodChemistry:X,2023,20:100961.
+[3]YiJ,GuoH,CaoZ,etal.WidelyTargetedMetabolomicsofMorchellaSextelataAfter
+=== PAGE 6 ===
+Hot‐AirDrying[J].FoodScience&Nutrition,2025,13(9):e70826.
+[4]SchreursM,PiampongsantS,RoncoroniM,etal.Predictingandimprovingcomplexbeer
+flavorthroughmachinelearning[J].NatureCommunications,2024,15(1):2368.
+[5]Dagan-WienerA,NissimI,BenAbuN,etal.Bitterornot?BitterPredict,atoolfor
+predictingtastefromchemicalstructure[J].ScientificReports,2017,7(1):12074.
+[6]GongY,DuanD,FuD,etal.Effectsofdryingmethodsonthenutritional,antioxidant
+capacityandvolatilecompoundsofMorchellasextelata[J].FoodChemistry:X,2026,
+34:103674.
+[7]LiaoY,XinM,DongH,etal.ComparisonofdifferentdryingprocessesofMorchella
+sextelata:Changesinvolatileandnon-volatilecomponents,colorandtexture[J].Food
+Chemistry:X,2025,25:102220.
+[8]LiuT,WuX,LongW,etal.Theeffectsofdifferentpostharvestdryingtemperatureson
+thevolatileflavorcomponentsandnon-volatilemetabolitesofMorchellasextelata[J].
+Horticulturae,2024,10(8):812.
+[9]SimoničM,FickoM,KlančnikS.Predictingcornmoisturecontentincontinuousdrying
+systemsusingLSTMneuralnetworks[J].Foods,2025,14(6):1051.
+[10]YounasS,LiuC,QuH,etal.Multispectralimagingforpredictingthewaterstatusin
+mushroomduringhot‐airdehydration[J].Journaloffoodscience,2020,85(4):903-909.
+[11]RenY,ZhuX,TiwariBK,etal.Terahertztime-domainspectroscopyimagingcombined
+withconvolutionallongshort-termmemoryneuralnetworkforInsitumoisturereduction
+predictionofparticlefoodsduringpulsedfluidizedbeddrying[J].JournalofFood
+Engineering,2024,381:112183.
+[12]OmariA,Behroozi‐KhazaeiN,SharifianF.Dryingkineticandartificialneuralnetwork
+modelingofmushroomdryingprocessinmicrowave‐hotairdryer[J].JournalofFood
+ProcessEngineering,2018,41(7):e12849.
+[13]GuoJ,LiuY,LeiD,etal.CombiningDeepLabV3+andLSTMforintelligentdrying
+strategyoptimizationinfruitsandvegetablesbasedonappearancequality:Acasestudy
+ofPleurotuseryngii[J].ComputersandElectronicsinAgriculture,2025,230:109929.
+[14]YangK,ZhaoM,ArgyropoulosD.Deeplearningdrivenmethodologyfortheprediction
+ofmushroommoisturecontentusinganovelLED-basedportablehyperspectralimaging
+system[J].SmartAgriculturalTechnology,2025,10:100747.
+[15]GiteSS,KarmakarM,MokashiS,etal.Explorationofsimulatedhumanolfactory
+systemanditsintegrationwithmachinelearningalgorithmsforfoodqualityassessment:
+Areview[J].TrendsinFoodScience&Technology,2025,159:104977.
+=== PAGE 7 ===
+[16]GeX,ZhouY,LiQ,etal.Machinelearningforfoodflavorpredictionandregulation:
+models,dataintegration,andfutureperspectives[J].JournalofAdvancedResearch,
+2025.
+[17]CuiZ,QiC,ZhouT,etal.Artificialintelligenceandfoodflavor:HowAImodelsare
+shapingthefutureandrevolutionarytechnologiesforflavorfooddevelopment[J].
+Comprehensivereviewsinfoodscienceandfoodsafety,2025,24(1):e70068.
+[18]WangZ,ZhangM,MujumdarAS,etal.AItechnologyinsmartdryingoffoods:A
+criticalreviewofresearchandapplications[J].InnovativeFoodScience&Emerging
+Technologies,2025,103:104052.
+[19]IvanovaM,KatrandzhievN,DospatlievL,etal.Mathematicalmodelingofdrying
+kineticsofMorchellaesculentamushroom,Bulgaria[J].2020.
+[20]JiH,PuD,YanW,etal.Recentadvancesandapplicationofmachinelearninginfood
+flavorpredictionandregulation[J].TrendsinFoodScience&Technology,2023,138:
+738-751.
+[21]孙海斓,裴龙英,陈瑶,等.基于电子鼻和顶空气相色谱-离子迁移谱分析不同干燥方式
+对羊肚菌挥发性化合物的影响[J].食品工业科技,2024,45(07):261-269.
+1.2项目已有的基础及积累
+申请人前期对食品风味物质解析、干燥过程智能建模及发酵工艺优化等方面进行了
+研究。就本课题而言，工作基础主要包括：
+1.2.1食品风味物质精准解析
+团队成员已熟练运用电子鼻（E-nose）结合顶空气相色谱-离子迁移谱（HS-GC-IMS）
+等先进风味组学技术，成功对羊肚菌等食用菌在不同干燥处理下的挥发性化合物进行了
+系统鉴定与对比分析，明确了关键风味物质及其变化规律。
+图3不同干燥方式下羊肚菌不同部位中位电子鼻雷达图
+和挥发性化合物的GC-IMS差异对比图谱
+=== PAGE 8 ===
+1.2.2干燥过程智能化建模与预测
+团队在食品干燥动力学与人工智能结合领域积累了丰富经验。已成功利用反向传播
+人工神经网络（BP-ANN）构建了热风干燥过程中巴沙鱼片水分含量的实时预测模型，
+模型预测精度高（R²=0.9965），验证了ANN在复杂干燥系统建模中的有效性。
+图4巴沙鱼片含水率的预测以及实测值与预测值水分比拟合度分析
+1.2.3多目标工艺优化
+团队掌握了将实验设计（如Box-Behnken）、人工神经网络与全局优化算法（如遗
+传算法）相结合的研究方法。已应用于黑木耳红枣发酵乳的工艺优化，实现了发酵参数
+的精准寻优，显著提升了产品品质。
+图5黑木耳红枣发酵乳模型性能的验证和遗传算法的寻优结果
+综上所述，项目申请人及团队在前期研究中，对于食品风味物质精准解析、干燥过
+程智能化建模与预测、多目标工艺优化方面做了一定工作，对羊肚菌干燥过程中关于风
+味预测的实验设计、实验方法、数据分析等较为熟悉，具有一定的实验基础及经验积累，
+具备食品风味测定和机器学习的相关技术，发表了相关文章，有一定的写作能力，可以
+保证项目的顺利开展。
+=== PAGE 9 ===
+1.3与本项目有关的研究已取得的成绩
+本研究依托指导老师正在进行的省级课题开展研究，指导教师长期开展食品加工、
+风味代谢和功能活性物质研究，在SCI和北大中文核心收录期刊上发表相关论文10余
+篇，指导本科生第一作者发表2篇。
+2、项目研究目标及主要内容
+2.1研究目标
+本研究拟整合多组学（multi-omics）定量分析策略与机器学习神经网络算法，构建
+羊肚菌（Morchellaspp.）热风干燥过程中风味品质演变的精准预测模型。具体而言，通
+过耦合代谢组学（metabolomics）、挥发组学（volatilomics）及风味组学（flavoromics）
+的高通量检测手段，系统捕获干燥动力学进程中风味活性化合物（flavor-active
+compounds）的时序性变化规律；进而基于深度学习框架（如卷积神经网络CNN或长
+短期记忆网络LSTM），建立多源异构数据融合的风味品质预测模型，以实现对羊肚菌
+干燥阶段风味劣变/优化轨迹的精准判别与动态预报。
+2.2研究内容
+本研究采用多因素实验设计，以干燥方式（热风/真空冷冻/微波等）为核心调控变
+量，在干燥动力学时间尺度上系统采集羊肚菌的多维品质数据（代谢组、挥发组及关键
+理化参数）。通过构建深度学习驱动的多源异构数据融合模型（基于注意力机制的长短
+期记忆网络Attention-LSTM或图神经网络GNN），解析干燥微环境-风味代谢通路的
+耦合机制，建立面向不同干燥工艺的风味品质精准预测与优化决策系统。主要包括以下
+几个方面的研究：
+2.2.1羊肚菌风味品质因子的时序性变化数据收集。
+本研究以新鲜羊肚菌（Morchellaesculenta）菌伞与菌柄为实验材料，经标准化切块
+预处理后，分别实施真空冷冻干燥（VFD，冷阱-50℃、真空度10–12Pa）与热风干燥
+（HAD，50℃恒温）等工艺，按梯度时序采集干燥动力学数据并同步捕获挥发性化合物
+样本，基于电子鼻（PEN3系统）动态监测气味轮廓演变、结合顶空气相色谱-离子迁移
+谱（HS-GC-IMS）对41种挥发性风味物质进行定性定量解析及相对气味活度值（ROAV）
+关键风味物质筛选，进而构建融合水分比（MR）、干燥速率（DR）、挥发性化合物含
+量及ROAV值的多维时序数据库，最终通过主成分分析（PCA）揭示风味演变规律并为
+长短期记忆网络（LSTM）模型的构建提供数据支撑。
+2.2.2羊肚菌热风干燥与真空冷冻干燥过程的水分迁移预测模型的构建
+基于多维时序数据库，经数据归一化处理后将干燥时间、温度、相对湿度、空气流
+速及实时水分比作为输入变量，分别构建基于Levenberg-Marquardt算法的BP神经网络
+（静态预测）与融合门控机制的长短期记忆网络LSTM（动态预测）两种水分迁移预测
+模型，采用70%训练集、15%验证集及15%测试集的划分策略结合5折交叉验证进行模
+型训练与过拟合防控，以均方根误差（RMSE≤0.04）与决定系数（R²）为核心性能指
+=== PAGE 10 ===
+标评估模型精度，最终建立预测-反馈闭环控制逻辑以实现干燥过程动态优化。
+3、项目创新特色概述
+（1）研究思路创新：通过将研究视角延伸至干燥过程的“黑箱”内部，致力于解
+析风味物质与水分迁移的时序性动态变化规律，为精准调控干燥工艺、定向塑造产品风
+味提供了科学依据，实现了从“经验控制”到“过程解析”的跃升。
+（2）研究手段整合创新：研究以人工神经网络（ANN）为核心，结合电子鼻、顶
+空气相色谱-离子迁移谱（HS-GC-IMS）以及相对气味活度值（ROAV）等多种技术，旨在
+探究羊肚菌在不同干燥方式下风味品质的演化规律，并构建智能化的干燥过程预测与调
+控模型。
+4、项目研究技术路线
+=== PAGE 11 ===
+5、研究进度安排
+本项目预计1年内完成，具体进展计划如下：
+（1）2026年6月~2026年9月，主要研究内容：
+①完成神经网络模型的构建
+②完成羊肚菌风味预测模型软件的初步开发
+（2）2026年10月~2027年4月，主要研究内容：
+①完成羊肚菌多维时序数据库的构建
+②完成羊肚菌风味预测模型的训练
+③完成羊肚菌风味预测模型软件的开发，投稿论文
+=== PAGE 12 ===
+（3）2027年5月~2027年6月，主要研究内容：
+①准备结题材料
+6、项目组成员分工
+（1）组员一：羊肚菌风味预测模型软件的开发
+（2）组员二：羊肚菌风味预测神经网络模型的构建
+（3）组员三：羊肚菌整体气味轮廓的构造
+（4）组员四：羊肚菌的HS-GC-IMS分析
+（5）组员五：羊肚菌多源风味数据整合，以及关键风味物质的筛选
+三、学校提供条件（包括项目开展所需的实验实训情况、配套经费、相关扶持政策等）
+学校拥有自治区级新疆黑木耳工程技术研究中心和新疆新能源与储能技术重点实
+验室等平台。食品科学与工程学院食品分析理化实验室、精密仪器检测实验室和食品
+微生物实验室等，具备完善的分析、检测仪器与设备，包括本项目需要用到的电热恒
+温鼓风干燥箱、真空冷冻干燥机、料理机、电子天平、电子鼻系统、顶空气相色谱-
+离子迁移谱（HS-GC-IMS）、纯水仪、恒温培养箱等仪器设备，可为本项目的顺利实
+施提供有力支撑。
+四、预期成果
+（1）阐明不同干燥方式对羊肚菌风味轮廓的差异化影响。
+（2）构建高精度的羊肚菌干燥过程水分迁移预测模型。
+（3）发表高水平论文一篇
+五、经费预算
+支出类型 计算根据及理由 金额（单位：元）
+出版版面费、专利费 发表论文或专利费用 4500
+材料费用于项目研发的元器件、软硬件
+测试、项目原材料、试剂耗材等4000
+资料费 相关资料打印、复印费 500
+差旅费、会议费、国际
+合作与交流费用于本项目调研、参加会议、培
+训、交流学习等500
+其他费用 根据项目实际开支填写 500
+总经费（元） 10000
+=== PAGE 13 ===
+注：总经费按照学校立项文件中下拨经费填写。具体包括：
+1、调研、差旅费；
+2、用于项目研发的元器件、软硬件测试、小型硬件购置费等；
+3、资料购置、打印、复印、印刷等费用；
+4、学生撰写与项目有关的论文版面费、申请专利费等。
+六、指导教师意见：
+签名： 年月日
+专家组评审意见
+评分项目内容及分值 评分
+1项目选题科学、内容新颖、具有挑战性和前景价值，有助于增强学生创
+新意识和实践能力，能体现知识创新、技术创新或研究方法创新，实施
+手段以实验为主。（30分）
+2项目方案条理清晰，实验设计合理，方法可行，实验条件能满足项目要
+求。（60分）
+3预期目标明确。（10分）
+合计
+七、专家组评审意见：
+专家组成员（至少2位专家）签字： 年月日
+=== PAGE 14 ===
+八、学院意见：
+签字（盖章）： 年月日
+九、教务处意见：
+签字（盖章）： 年月日
